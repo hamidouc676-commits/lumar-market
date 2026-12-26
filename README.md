@@ -2836,3 +2836,104 @@ export class LumarApiClient {
 
 export const ApiService = LumarApiClient;
 
+
+/
+├── .env.example
+├── .gitignore
+├── README.md
+├── bun.lock
+├── index.html
+├── metadata.json
+├── package-lock.json
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── vitest.config.ts
+├── .backups/
+│   ├── checkpoint-pre-step2-photo-ai.tar.gz
+│   └── pre-frontend-cleanup-2026-12-03.tar.gz
+├── assets/
+│   └── .aistudio/
+│       └── .gitignore
+├── public/
+│   ├── lumar-icon.jpg
+│   └── assets/
+│       └── aistudio/
+│           ├── Screenshot_20261121-222953_663636b1.png
+│           ├── file_00000000352082439dc8166964b50384_892a7d73.png
+│           └── file_000000008ccc824396db7dfdf4fd8668_5253464f.png
+├── src/
+│   ├── App.tsx
+│   ├── data.ts
+│   ├── index.css
+│   ├── main.tsx
+│   ├── types.ts
+│   ├── vite-env.d.ts
+│   ├── assets/
+│   │   └── images/ (19 fichiers .jpg)
+│   ├── components/
+│   │   ├── BottomNav.tsx
+│   │   ├── DeliverySignatureModal.tsx
+│   │   ├── ImageSearch.tsx
+│   │   ├── LumarLivraisonCockpit.tsx
+│   │   └── core/
+│   │       ├── LumarAccountView.tsx
+│   │       ├── LumarAdminSpace.tsx
+│   │       ├── LumarAppSettings.tsx
+│   │       ├── LumarAuthModal.tsx
+│   │       ├── LumarCartView.tsx
+│   │       ├── LumarCategoriesView.tsx
+│   │       ├── LumarCheckoutFlow.tsx
+│   │       ├── LumarChopik.tsx
+│   │       ├── LumarDeliveryTracking.tsx
+│   │       ├── LumarDemandesHub.tsx
+│   │       ├── LumarGpsMap.tsx
+│   │       ├── LumarHeader.tsx
+│   │       ├── LumarHome.tsx
+│   │       ├── LumarMarketReceiptModal.tsx
+│   │       ├── LumarNotificationsModal.tsx
+│   │       ├── LumarOrderDetailView.tsx
+│   │       ├── LumarPhotoRecognitionModal.tsx
+│   │       ├── LumarProductDetail.tsx
+│   │       ├── LumarProductDetailModal.tsx
+│   │       ├── LumarProductRequestModal.tsx
+│   │       ├── LumarProductVariantSelector.tsx
+│   │       ├── LumarPromoHero.tsx
+│   │       ├── LumarQrModal.tsx
+│   │       ├── LumarRefundModal.tsx
+│   │       ├── LumarSearch.tsx
+│   │       ├── LumarSellerSpace.tsx
+│   │       ├── LumarXofGuideModal.tsx
+│   │       └── home/
+│   │           ├── HomeCategoryGrid.tsx
+│   │           ├── HomeProductCard.tsx
+│   │           ├── HomeSearchBar.tsx
+│   │           └── HomeVerifiedSellers.tsx
+│   ├── context/
+│   │   ├── CurrencyContext.tsx
+│   │   └── LanguageContext.tsx
+│   ├── services/
+│   │   ├── api.ts
+│   │   └── feexpayClientService.ts
+│   └── utils/
+│       ├── categoriesCatalog.ts
+│       ├── forYouRecommendations.ts
+│       ├── imageOptimizer.ts
+│       ├── lumarCurrency.ts
+│       ├── lumarQrEngine.ts
+│       ├── lumarReceiptEngine.ts
+│       ├── orderSystem.ts
+│       ├── productMedia.ts
+│       ├── variantEngine.ts
+│       └── xofSpecifications.ts
+└── tests/
+├── categories_v1.test.ts
+├── frontend_security_and_api.test.ts
+├── image_search.test.ts
+├── lot1_cart_variants_nav.test.ts
+├── lot2_search_media_orders_addresses.test.ts
+├── lot3_spaces_ergonomics.test.ts
+├── product_detail_v1.test.ts
+├── purchase_journey_v1.test.ts
+└── variant_selection_v1.test.ts
+
